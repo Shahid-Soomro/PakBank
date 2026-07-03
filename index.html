@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PakBank</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- =========================
+             SIDEBAR
+        ========================== -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>PAkBank</h2>
+            </div>
+
+            <!-- Hamburger Button -->
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <ul class="menu">
+
+                <li class="active">
+                    <a href="#">
+                        <i class="fa-solid fa-house"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>Accounts</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-money-bill-transfer"></i>
+                        <span>Transactions</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Analytics</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-credit-card"></i>
+                        <span>Cards</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </aside>
+
+        <!-- =========================
+             MAIN CONTENT
+        ========================== -->
+
+        <main class="main-content">
+
+            <!-- Header -->
+
+            <header class="header">
+
+                <div class="search-box">
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search Transactions...">
+
+                </div>
+
+                <div class="header-right">
+
+                    <button id="themeBtn">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+
+                    <div class="profile">
+                        <img
+                            src="https://i.pravatar.cc/100"
+                            alt="Profile">
+                    </div>
+
+                </div>
+
+            </header>
+
+                        <!-- =========================
+                 DASHBOARD CARDS
+            ========================== -->
+
+            <section class="cards">
+
+                <div class="card balance-card">
+                    <h3>Total Balance</h3>
+                    <h1 id="balance">$12,540</h1>
+                    <p>Available Balance</p>
+                </div>
+
+                <div class="card income-card">
+                    <h3>Income</h3>
+                    <h2 id="income">$4,200</h2>
+                </div>
+
+                <div class="card expense-card">
+                    <h3>Expense</h3>
+                    <h2 id="expense">$2,180</h2>
+                </div>
+
+                <div class="card saving-card">
+                    <h3>Savings</h3>
+                    <h2 id="saving">$8,340</h2>
+                </div>
+
+            </section>
+
+            <!-- =========================
+                 CREDIT CARD
+            ========================== -->
+
+            <section class="credit-card">
+
+                <div class="bank-card" id="bankCard">
+
+                    <div class="card-top">
+                        <span class="bank-name">PAkBank</span>
+                        <i class="fa-solid fa-credit-card"></i>
+                    </div>
+
+                    <div class="card-chip">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+
+                    <h2 id="cardNumber">
+                        **** **** 667 4589
+                        <button id="toggleCardNumber" class="view-card-btn">
+    <i class="fas fa-eye"></i>
+    
+</button>
+                    </h2>
+
+                    <div class="card-bottom">
+
+                        <div>
+                            <small>Card Holder</small>
+                            <p id="cardHolder">
+                                Shahid Soomro
+                            </p>
+                        </div>
+
+                        <div>
+                            <small>Expiry Date</small>
+                            <p id="cardExpiry">
+                                08/29
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- =========================
+                 TRANSACTIONS
+            ========================== -->
+
+            <section class="transactions">
+
+                <h2>Recent Transactions</h2>
+
+                <div class="transaction-form">
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Transaction Name">
+
+                    <input
+                        type="number"
+                        id="amount"
+                        placeholder="Amount">
+
+                    <select id="type">
+                        <option value="income">Income</option>
+                        <option value="expense">Expense</option>
+                    </select>
+
+                    <button id="addBtn">
+                        <i class="fa-solid fa-plus"></i>
+                        Add Transaction
+                    </button>
+
+                </div>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Name</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="transactionTable">
+
+                        <!-- JavaScript yahan transactions show karegi-->
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
